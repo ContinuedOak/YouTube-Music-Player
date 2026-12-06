@@ -8,6 +8,7 @@ This project is and always will be open-source.
 * This project is a personally passion project that is NOT affilated with Google, YouTube or YouTube Music and is not supported by them in ANY way.
 * This project will never ask for money, Google Login Information, or other personal information.
 * This project never collects any data, it only reads and writes files into and from %appdata%/OakMusic, for Playlist, settings. however everything is saved to a json file so you can read and edit everything.
+* Source code is for v0.1.3 and has not been updated to latest version
 
 ## Images:
 
